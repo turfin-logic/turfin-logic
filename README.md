@@ -53,7 +53,7 @@ I release tools I want to test in practice, improve through real usage, and main
 
 <br/>
 
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=turfin-logic&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=turfin-logic&theme=tokyonight&cb=1798393745)
 
 <br/>
 
@@ -66,7 +66,7 @@ I release tools I want to test in practice, improve through real usage, and main
 
 <div align="center">
 
-<a href="https://discord.gg/n95nfbD3"><img src="https://img.shields.io/badge/Discord-law__deth__77-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<a href="https://discord.gg/n95nfbD3"><img src="https://img.shields.io/badge/Discord-law__deth__77-5865F2?style=for-the-badge&logo=discord&logoColor=white&cb=1798393745" alt="Discord" /></a>
 
 <br/><br/>
 
